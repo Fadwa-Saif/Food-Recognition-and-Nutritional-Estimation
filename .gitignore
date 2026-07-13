@@ -1,0 +1,35 @@
+# --- Jupyter / Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+
+# --- Data (do NOT commit raw dataset or extracted images) ---
+data/
+*.tar.gz
+food-101/
+raw/
+extracted/
+
+# --- Large / generated artifacts outside demo/ ---
+*.h5
+*.ckpt
+*.log
+
+# --- Colab / Drive sync artifacts ---
+*.gdoc
+*.gsheet
