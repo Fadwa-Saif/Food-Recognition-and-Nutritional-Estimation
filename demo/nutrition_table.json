@@ -1,0 +1,212 @@
+{
+  "hamburger": {
+    "calories": 231,
+    "proteines_g": 13.5,
+    "glucides_g": 4.5,
+    "lipides_g": 17,
+    "source_produit": "PRESIDENT BURGER CHEDDAR EMMENTAL 12 TRANCHES 200g"
+  },
+  "sushi": {
+    "calories": 296,
+    "proteines_g": 41,
+    "glucides_g": 4.9,
+    "lipides_g": 3.6,
+    "source_produit": "Algues nori"
+  },
+  "ramen": {
+    "calories": 160,
+    "proteines_g": 5.2,
+    "glucides_g": 32,
+    "lipides_g": 0.8,
+    "source_produit": "Ramen saveur boeuf"
+  },
+  "tacos": {
+    "calories": 300,
+    "proteines_g": 8.5,
+    "glucides_g": 52.2,
+    "lipides_g": 5.9,
+    "source_produit": "Pain Tacos Maxi"
+  },
+  "french_fries": {
+    "calories": 161,
+    "proteines_g": 2.5,
+    "glucides_g": 20,
+    "lipides_g": 4,
+    "source_produit": "Alumettes Just au Four"
+  },
+  "caesar_salad": {
+    "calories": 108,
+    "proteines_g": 4.9,
+    "glucides_g": 3.9,
+    "lipides_g": 7.8,
+    "source_produit": "Caesar Poulet rôti"
+  },
+  "greek_salad": {
+    "calories": 259,
+    "proteines_g": 18.2,
+    "glucides_g": 0.6,
+    "lipides_g": 19.9,
+    "source_produit": "Greek style salad cheese"
+  },
+  "spaghetti_bolognese": {
+    "calories": 163,
+    "proteines_g": 7,
+    "glucides_g": 17,
+    "lipides_g": 7.1,
+    "source_produit": "Spaghetti à la bolognaise"
+  },
+  "spaghetti_carbonara": {
+    "calories": 142.142857142857,
+    "proteines_g": 4.8,
+    "glucides_g": 15,
+    "lipides_g": 6.7,
+    "source_produit": "Spaghetti carbonara"
+  },
+  "lasagna": {
+    "calories": 164,
+    "proteines_g": 6.9,
+    "glucides_g": 11,
+    "lipides_g": 10,
+    "source_produit": "Lasagnes de bœuf à la crème de mozzarella"
+  },
+  "fried_rice": {
+    "calories": 168,
+    "proteines_g": 4.5,
+    "glucides_g": 25.0,
+    "lipides_g": 5.5,
+    "source_produit": "Valeur de référence (aucune correspondance API fiable)"
+  },
+  "dumplings": {
+    "calories": 174.766355140187,
+    "proteines_g": 9.25925925925926,
+    "glucides_g": 27.5925925925926,
+    "lipides_g": 3.51851851851852,
+    "source_produit": "vegetable fusion gyoza"
+  },
+  "spring_rolls": {
+    "calories": 250,
+    "proteines_g": 7,
+    "glucides_g": 29,
+    "lipides_g": 12,
+    "source_produit": "Spring rolls"
+  },
+  "chicken_curry": {
+    "calories": 165,
+    "proteines_g": 14.0,
+    "glucides_g": 6.0,
+    "lipides_g": 10.0,
+    "source_produit": "Valeur de référence (aucune correspondance API fiable)"
+  },
+  "chicken_wings": {
+    "calories": 248,
+    "proteines_g": 16,
+    "glucides_g": 10,
+    "lipides_g": 16,
+    "source_produit": "Wings poulet pané epicer"
+  },
+  "steak": {
+    "calories": 271,
+    "proteines_g": 25.0,
+    "glucides_g": 0.0,
+    "lipides_g": 18.0,
+    "source_produit": "Valeur de référence (aucune correspondance API fiable)"
+  },
+  "grilled_salmon": {
+    "calories": 104.166666666667,
+    "proteines_g": 17.7083333333333,
+    "glucides_g": 4.16666666666667,
+    "lipides_g": 2.08333333333333,
+    "source_produit": "Grilled Salmon"
+  },
+  "hot_dog": {
+    "calories": 282,
+    "proteines_g": 8.9,
+    "glucides_g": 49,
+    "lipides_g": 4.8,
+    "source_produit": "HOT DOG x4"
+  },
+  "club_sandwich": {
+    "calories": 224,
+    "proteines_g": 8.1,
+    "glucides_g": 28,
+    "lipides_g": 8.8,
+    "source_produit": "XXL poulet rôti crudités"
+  },
+  "pancakes": {
+    "calories": 355,
+    "proteines_g": 5.7,
+    "glucides_g": 46,
+    "lipides_g": 16,
+    "source_produit": "Pancakes sans conservateurs Farine de blé issue de Moulins Français"
+  },
+  "waffles": {
+    "calories": 450,
+    "proteines_g": 3.4,
+    "glucides_g": 68,
+    "lipides_g": 15,
+    "source_produit": "Gaufres caramel bio"
+  },
+  "omelette": {
+    "calories": 154,
+    "proteines_g": 11.0,
+    "glucides_g": 1.6,
+    "lipides_g": 11.5,
+    "source_produit": "Valeur de référence (aucune correspondance API fiable)"
+  },
+  "ice_cream": {
+    "calories": 542,
+    "proteines_g": 3.1,
+    "glucides_g": 58.4,
+    "lipides_g": 32.9,
+    "source_produit": "Noisetta"
+  },
+  "cheesecake": {
+    "calories": 59,
+    "proteines_g": 9.5,
+    "glucides_g": 4.8,
+    "lipides_g": 0.2,
+    "source_produit": "Skyr sans lactose Cheesecake au citron"
+  },
+  "chocolate_cake": {
+    "calories": 504.347826086957,
+    "proteines_g": 4.34782608695652,
+    "glucides_g": 71.7391304347826,
+    "lipides_g": 22.1739130434783,
+    "source_produit": "Tonik"
+  },
+  "pizza": {
+    "calories": 249,
+    "proteines_g": 9.7,
+    "glucides_g": 31,
+    "lipides_g": 9.3,
+    "source_produit": "Pizza Margherita"
+  },
+  "pad_thai": {
+    "calories": 122,
+    "proteines_g": 5.8,
+    "glucides_g": 12,
+    "lipides_g": 4.5,
+    "source_produit": "céréales et légumes, façon pad thaï, bio"
+  },
+  "fish_and_chips": {
+    "calories": 230,
+    "proteines_g": 11,
+    "glucides_g": 19,
+    "lipides_g": 12,
+    "source_produit": "Colin d'Alaska façon Fish and Chips"
+  },
+  "donuts": {
+    "calories": 438,
+    "proteines_g": 5.2,
+    "glucides_g": 53,
+    "lipides_g": 22.8,
+    "source_produit": "Donut"
+  },
+  "apple_pie": {
+    "calories": 197,
+    "proteines_g": 1.7,
+    "glucides_g": 34,
+    "lipides_g": 5.7,
+    "source_produit": "Tarte Tatin"
+  }
+}
